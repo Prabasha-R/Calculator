@@ -174,12 +174,7 @@ class Calculator:
         self.history_label.config(text="")
         self.update_display()
 
-    def delete_last(self):
-        if self.just_calculated:
-            self.clear()
-            return
-        self.expression = self.expression[:-1]
-        self.update_display()
+  
 
     def calculate(self):
         if not self.expression:
