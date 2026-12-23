@@ -50,3 +50,4 @@ git push -u origin main
 ```
 
 If the repository already has a remote, check it with `git remote -v` instead of adding it again.
+TRY THIS GUYS ITS EASY TO USE
