@@ -112,7 +112,7 @@ class Calculator:
             "number": (self.NUMBER_BG, self.NUMBER_HOVER, self.TEXT),
             "operator": (self.OPERATOR_BG, self.OPERATOR_HOVER, "#171923"),
             "clear": ("#3A3040", "#514052", "#FFB4C0"),
-            "delete": ("#3A3040", "#514052", "#FFB4C0"),
+            "delete": ("#202A44", "#405B80", "#A9D6F5")
             "special": (self.NUMBER_BG, self.NUMBER_HOVER, self.TEXT),
             "equal": ("#48C78E", "#35AD78", "#10251D"),
         }
@@ -174,7 +174,12 @@ class Calculator:
         self.history_label.config(text="")
         self.update_display()
 
-  
+    def delete_last(self):
+        if self.just_calculated:
+            self.clear()
+            return
+        self.expression = self.expression[:-1]
+        self.update_display()
 
     def calculate(self):
         if not self.expression:
